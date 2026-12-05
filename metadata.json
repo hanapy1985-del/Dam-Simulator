@@ -1,0 +1,6 @@
+{
+  "name": "Hydroelectric Dam Simulator 3D",
+  "description": "3D WebGL Hydroelectric Dam Simulator with 3 animated spillway gates, GPU-accelerated particle physics, dynamic reservoir hydrology, weather system, and downstream village flood simulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
